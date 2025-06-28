@@ -1,0 +1,46 @@
+{
+  "name": "solana-portfolio-tracker",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "indexer": "tsx src/indexer/main.ts",
+    "api": "tsx src/api/server.ts"
+  },
+  "keywords": [
+    "solana",
+    "defi",
+    "portfolio",
+    "indexer",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Solana DeFi portfolio tracker and indexer",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.1",
+    "@types/node": "^24.0.3",
+    "axios": "^1.10.0",
+    "dotenv": "^16.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3",
+    "@solana/web3.js": "^1.95.2",
+    "@solana/spl-token": "^0.4.8",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "node-cron": "^3.0.3",
+    "ws": "^8.16.0",
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/ws": "^8.5.10",
+    "@types/node-cron": "^3.0.11"
+  }
+}
