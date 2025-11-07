@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/tanmaydhobale-polymcp-badge.png)](https://mseep.ai/app/tanmaydhobale-polymcp)
+
 # Polymarket MCP Server
 
 A Model Context Protocol (MCP) server that provides conversational access to Polymarket prediction markets.
